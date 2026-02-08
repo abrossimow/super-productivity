@@ -32,6 +32,7 @@
             <div class="search-result-content">
               <div class="task-info">
                 <div class="task-title">{{ item?.title }}</div>
+                <div class="task-notes-preview" [innerHTML]="item.notePreview | safeHtml"></div>
                 <div class="task-icons">
                   @if (item.ctx) {
                     <tag

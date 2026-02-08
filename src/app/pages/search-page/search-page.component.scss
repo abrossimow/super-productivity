@@ -32,6 +32,15 @@
           width: 100%;
           cursor: pointer !important;
 
+          .task-notes-preview {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 4px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+
           .task-info {
             display: flex;
             align-items: center;

@@ -7,6 +7,7 @@ export interface SearchItem {
   id: string;
   title: string;
   taskNotes: string;
+  notePreview: String;
 
   // for the navigation
   projectId: string | null;

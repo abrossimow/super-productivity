@@ -89,10 +89,17 @@ export class SearchPageComponent implements OnInit {
         ? (tasks.find((t) => t.id === task.parentId) as Task).tagIds[0]
         : task.tagIds[0];
 
+      const notePreview = task.notes 
+        ? task.notes.length > 140 
+          ? task.notes.substring(0, 140) + '...' 
+          : task.notes
+        : '';
+      
       return {
         id: task.id,
         title: task.title,
         taskNotes: task.notes || '',
+        notePreview: notePreview,
         projectId: task.projectId || null,
         parentId: task.parentId || null,
         tagId,
